@@ -1,0 +1,124 @@
+:root {
+  /* font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; */
+  font-family:
+  -apple-system,
+  BlinkMacSystemFont,
+  Segoe UI,
+  Roboto,
+  Oxygen,
+  Ubuntu,
+  Cantarell,
+  Fira Sans,
+  Droid Sans,
+  Helvetica Neue,
+  sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background: #9f98d4;
+  background: linear-gradient(45deg,rgba(159, 152, 212, 1) 1%, rgba(83, 211, 237, 1) 84%);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 1.1;
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  border-radius: 2rem;
+  border: 1px solid transparent;
+  padding: 0.6em 1.5em;
+  font-size: 0.8em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  text-transform: uppercase;
+  display: flex;
+
+  svg {
+    height: 16px;
+    width: 16px;
+    path {
+      stroke: blue;
+    }
+  }
+  svg:hover {
+    transform: rotate(-360deg);
+    transition: 0.5s transform;
+  }
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+button:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: pointer;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+li {
+  list-style: none;
+  text-align: left;
+  line-height: 1rem;
+  padding: 8px;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+input,
+input:-internal-autofill-selected {
+  height: 1.5rem;
+  background-color: #F7f7f7;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  color: black;
+  font-size: 1rem;
+}

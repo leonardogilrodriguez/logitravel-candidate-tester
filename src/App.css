@@ -1,0 +1,158 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/** mine, not default */
+.mainBox {
+  height: 40vh;
+  width: 60vw;
+  background-color: white;
+  color: black;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.formBox {
+  height: auto;
+  z-index: 2;
+  position: fixed;
+  top: 100px;
+
+  p {
+    text-align: left;
+  }
+
+  div {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+}
+
+.textWrapper {
+  background-color: #F7F7F7;
+  border: 1px solid #CCC;
+  flex: 1;
+  padding: 0 8px;
+  overflow-y: auto;
+}
+
+.buttonSection {
+  display: inline-flex;
+  width: 100%;
+
+  .leftSide {
+    display: inline-flex;
+    gap: 1rem;
+  }
+  .rightSide {
+    flex: 1;
+      display: flex;
+      justify-content: flex-end;
+  }
+}
+
+.buttonPrimary {
+  background-color: blue;
+  color: white;
+}
+
+.buttonSecondary {
+  background-color: white;
+  color: blue;
+  border: 1px solid blue;
+}
+
+.overlay {
+  z-index: 1;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background-color: black;
+}
+
+/* slideIn */
+@keyframes slideIn {
+  from {
+    top: -100%;
+  }
+  to {
+    top: 100;
+  }
+}
+
+.slide-in {
+  animation: slideIn 1s ease-out forwards;
+}
+
+/* fadeIn */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.2;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.errorMessage {
+  font-size: 0.9rem;
+  color: crimson;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1;
+  text-align: left;
+}
+
+li.selected {
+  color: white;
+  background-color: blue;
+}
