@@ -44,7 +44,7 @@ export const useTextStore = create<TextState>()(
           const shiftItem = currentDeletedList.shift();
           if (shiftItem) {
             const updatedList = [...get().list, shiftItem];
-            set({ list: updatedList });
+            set({ list: updatedList, deletedList: [...currentDeletedList] });
           }
         }
       }
